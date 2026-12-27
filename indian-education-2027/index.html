@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Indian Education System &amp; The Topper Paradox (2027) — 64 Verified Sources | @RealArpitSingh</title>
-  <meta name="description" content="Official fact-check and 64 verified public sources for Arpit Singh (@RealArpitSingh)'s video on the Indian Education System &amp; The Topper Paradox (2027)." />
+  <title>Indian Education System &amp; The Topper Paradox (2027) — Verified Sources | @RealArpitSingh</title>
+  <meta name="description" content="Official fact-check and verified public sources for Arpit Singh (@RealArpitSingh)'s video on the Indian Education System &amp; The Topper Paradox (2027)." />
   <style>
     :root {
       --bg-base: #090b14;
@@ -590,7 +590,7 @@
       <h1>Indian Education System &amp; The Topper Paradox (2027)</h1>
       <p class="hero-sub">Official fact-check hub containing every statistic, government report, parliamentary reply, and peer-reviewed study cited in the video — synced for public verification.</p>
       <div class="hero-stats">
-        <span class="stat-chip">64 Verified Sources</span>
+        <span class="stat-chip">Verified Sources</span>
         <span class="stat-chip">8 Topic Categories</span>
         <span class="stat-chip">PIB • MoSPI • UDISE+ • OECD PISA • WEF • NIH</span>
       </div>
@@ -664,9 +664,9 @@
     const searchEl = document.getElementById("search");
 
     function renderPills() {
-      const allBtn = `<button class="pill ${activeSec === "ALL" ? "active" : ""}" data-id="ALL">All (64)</button>`;
+      const allBtn = `<button class="pill ${activeSec === "ALL" ? "active" : ""}" data-id="ALL">All</button>`;
       const secBtns = SECTIONS.map(s =>
-        `<button class="pill ${activeSec === s.id ? "active" : ""}" data-id="${s.id}">${s.id}. ${s.short} (${s.items.length})</button>`
+        `<button class="pill ${activeSec === s.id ? "active" : ""}" data-id="${s.id}">${s.id}. ${s.short}</button>`
       ).join("");
       pillsEl.innerHTML = allBtn + secBtns;
       pillsEl.querySelectorAll(".pill").forEach(btn => {
@@ -719,7 +719,7 @@
         </section>`;
       }
 
-      countEl.textContent = `Showing ${shown} of 64 verified sources`;
+      countEl.textContent = "Verified sources";
       contentEl.innerHTML = html || `<div class="empty glass">No matching sources found for "${esc(query)}".</div>`;
     }
 
