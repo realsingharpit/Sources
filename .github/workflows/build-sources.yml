@@ -1,0 +1,19 @@
+name: Build sources pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build static source lists
+        run: python3 build_sources.py
+      - name: Commit pages
+        run: |
+          git config user.name "Arpit Singh"
+          git config user.email "ks7669799@gmail.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Add static source links"
+          git push
