@@ -8,6 +8,7 @@ PAGES = {
  "short-ruki-ghadi": ("Ruki Hui Ghadi Bara Baje Phir Chali", ["wall clock history","time folklore India","New Year midnight traditions","clock repair history","Indian family traditions festival","midnight New Year celebration India","grief remembrance traditions India","analog clock history"], "https://youtube.com/shorts/TCUHnC5lzms"),
  "short-platform-tasveer": ("Platform Par Purani Tasveer Kyun Jalayi", ["railway station India history","Indian Railways nostalgia","New Year India travel","photograph history India","railway platform India culture","train journey India folklore","letting go past psychology","New Year morning traditions India"], "https://youtube.com/shorts/0ssr1GX8MBo"),
  "long-naye-saal-telephone-booth": ("Band STD Booth Ka Phone Khud Baj Utha", ["STD booth India history","telephone booth India","public telephone history","1999 New Year Eve","millennium celebrations India","telecommunications India 1990s","landline telephone India history","telephone folklore urban legend","time travel stories India","father son relationship India film","railway station India night","New Year Eve 1999 celebrations","Y2K India","telephone exchange India history","PCO booth India","trunk call India history","coin telephone history","Indian Railways 1999","family reconciliation stories","midnight telephone call folklore"], "https://youtu.be/zJSgQe3or7M"),
+ 
 }
 def fetch(q):
     url = "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&list=search&srlimit=50&srsearch=" + urllib.parse.quote(q)
