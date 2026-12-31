@@ -34,5 +34,19 @@ for folder, (title, queries, video) in PAGES.items():
     video_link = ('<p><a href="%s">%s</a></p>' % (html.escape(video), html.escape(video))) if video else ""
     page = '<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s - Sources</title><style>body{font-family:system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.7;background:#0b1020;color:#f5f5f5}a{color:#ffd166}li{margin:6px 0}</style></head><body><nav><a href="https://www.youtube.com/@RealArpitSingh">https://www.youtube.com/@RealArpitSingh</a> | <a href="https://www.instagram.com/real.arpitsingh/">https://www.instagram.com/real.arpitsingh/</a></nav><h1>%s</h1>%s<ul>%s</ul></body></html>' % (html.escape(title), html.escape(title), video_link, items)
     os.makedirs(folder, exist_ok=True)
-    open(os.path.join(folder, "index.html"), "w", encoding="utf-8").write(page)
-    print(folder, len(seen))
+
+  _extra=["fairground India history","carousel history","wooden horse fair","New Year India traditions","Indian folklore family","1990s India nostalgia","village fair India","fireworks New Year","childhood memories India","father daughter story","merry go round history","folk toys India","fairground rides history","Indian festivals winter","nostalgia psychology","intergenerational memory"]
+  _seen={}
+  for _q in _extra:
+   for _item in fetch(_q):
+    _t=_item["title"]
+    _seen[_t]="https://en.wikipedia.org/wiki/"+urllib.parse.quote(_t.replace(" ","_"))
+   time.sleep(1)
+  _items="".join('<li><a href="%s">%s</a></li>'%(html.escape(u),html.escape(t)) for t,u in _seen.items())
+  _video="https://youtu.be/PgkloLbQjdE"
+  _page='<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mele Ka Lakdi Ka Ghoda - Sources</title><style>body{font-family:system-ui,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.7;background:#0b1020;color:#f5f5f5}a{color:#ffd166}li{margin:6px 0}</style></head><body><nav><a href="https://www.youtube.com/@RealArpitSingh">https://www.youtube.com/@RealArpitSingh</a> | <a href="https://www.instagram.com/real.arpitsingh/">https://www.instagram.com/real.arpitsingh/</a></nav><h1>Mele Ka Lakdi Ka Ghoda</h1><p><a href="'+_video+'">'+_video+'</a></p><ul>'+_items+'</ul></body></html>'
+  os.makedirs("long-mele-ka-lakdi-ghoda",exist_ok=True)
+  open("long-mele-ka-lakdi-ghoda/index.html","w",encoding="utf-8").write(_page)
+print("long-mele-ka-lakdi-ghoda",len(_seen))
+   open(os.path.join(folder, "index.html"), "w", encoding="utf-8").write(page)
+   print(folder, len(seen))
